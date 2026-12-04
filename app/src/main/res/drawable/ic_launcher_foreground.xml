@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="10">
+
+        <!-- Android head antennas -->
+        <path
+            android:pathData="M53,36 L48,27"
+            android:strokeColor="#28C76F"
+            android:strokeLineCap="round"
+            android:strokeWidth="2.4" />
+        <path
+            android:pathData="M67,36 L72,27"
+            android:strokeColor="#28C76F"
+            android:strokeLineCap="round"
+            android:strokeWidth="2.4" />
+
+        <!-- Android head dome -->
+        <path
+            android:fillColor="#28C76F"
+            android:pathData="M45,50 A15,15 0 0,1 75,50 Z" />
+
+        <!-- Android eyes -->
+        <path
+            android:fillColor="#14161A"
+            android:pathData="M54,43 m-2.1,0 a2.1,2.1 0 1,0 4.2,0 a2.1,2.1 0 1,0 -4.2,0" />
+        <path
+            android:fillColor="#14161A"
+            android:pathData="M66,43 m-2.1,0 a2.1,2.1 0 1,0 4.2,0 a2.1,2.1 0 1,0 -4.2,0" />
+
+        <!-- Primary diagonal echo wave wrapping under Android head -->
+        <path
+            android:pathData="M43,34 C43,49 55,60 76,58"
+            android:strokeColor="#28C76F"
+            android:strokeLineCap="round"
+            android:strokeWidth="6.2" />
+
+        <!-- Inner echo arc -->
+        <path
+            android:pathData="M42,50 C43,59 50,65 60,66"
+            android:strokeColor="#28C76F"
+            android:strokeLineCap="round"
+            android:strokeWidth="5.6" />
+
+        <!-- Outer echo arc (Emerald -> Crimson gradient) -->
+        <path
+            android:pathData="M36,39 C31,55 41,72 58,74 C64,75 69,73 73,70"
+            android:strokeLineCap="round"
+            android:strokeWidth="5.2">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:endX="70"
+                    android:endY="73"
+                    android:startX="35"
+                    android:startY="42"
+                    android:type="linear">
+                    <item
+                        android:color="#FF28C76F"
+                        android:offset="0.0" />
+                    <item
+                        android:color="#FF28C76F"
+                        android:offset="0.38" />
+                    <item
+                        android:color="#FFD92638"
+                        android:offset="0.78" />
+                    <item
+                        android:color="#FFD92638"
+                        android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+</vector>
